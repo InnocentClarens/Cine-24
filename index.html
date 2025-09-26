@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width-device-width"/>
+        <meta http-equiv="X-UA-compatible" content="IE=edge"/>
+        <link rel="stylesheet" href="styles.css"/>
+    <title>Movie Cinema</title>
+    <img src="cine.jpg.png" class="img-fluid" id="cine">
+    </head>
+    
+    <body>
+        <div class="poster-container">
+            <div class="row">
+                <div class="col-6"></div>
+            <img src="BadGuys.jpg" alt="" id="badguys">
+            <img src="Divorce.jpg" id="divorce">
+            <img src="Mission.jpeg" id="mission">
+            <img src="IndianaJones.jpg" id="indiana">
+            <img src="revenge.jpg" id="revenge">
+            </div>
+        </div>
+
+        <div class="movie-container">
+            <label> Select a movie </label>
+            <select id="movie">
+                <option value="20"> Bad guys 2</option>
+                <option value="20"> Indiana Jones 10</option>
+                <option value="20"> Mission Impossible</option>
+                <option value="20"> The Revenge</option>
+                <option value="20"> The divorce</option>
+            </select>
+        </div>
+        <ul>
+            <li>
+                <div class="seat"></div>
+                <small>Available</small>
+            </li>
+            <li>
+                <div class="seat selected"></div>
+                <small>Selected</small>
+            </li>
+            <li>
+                <div class="seat sold"></div>
+                <small>Unavailable</small>
+            </li>
+        </ul>
+        <div class="container">
+        <div class="screen">
+        </div>
+        <div class="row"> 
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+        </div>
+        <div class="row">
+        <div class="seat sold"></div>
+        <div class="seat sold"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+        <div class="seat sold"></div>
+        <div class="seat sold"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+        <div class="seat"></div>
+        </div>
+    
+        <div class="row">
+            <div class="seat sold"></div>
+            <div class="seat sold"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+        </div>
+        <div class="row">
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat sold"></div>
+            <div class="seat sold"></div>
+            <div class="seat sold"></div>
+            <div class="seat sold"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+        </div>
+        <div class="row">
+            <div class="seat sold"></div>
+            <div class="seat sold"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+            <div class="seat"></div>
+        </div>
+        <p class="text">
+        Thank you for visiting. You have selected <span id="count"> 0 </span> seat(s) for a total of $<span id="total">0</span>
+        </p>
+        <p class="corner-text" id="textcorner"> 2025 CINE24- All rights reserved</p>
+        <button class="btn btn-primary" id="button">Purchase Ticket</button>
+        <script src="script.js"></script>
+    </body>
+</html>
